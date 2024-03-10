@@ -16,4 +16,16 @@
 5. Then started to create an Package in Go Lang then implemented the package in main function and used it.
   . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/cdee7676-dcb8-4264-b51b-07657cba0da7)
 
-6. 
+6. Started to create an http server using GO Lang and hosted it in the local server.
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/6ccb2dca-eaca-4726-9526-9f4f6f911c3a)
+
+7. Then Update the endpoints as mentioned below: 
+  . /hello - helloworld
+  . /name - your name
+  . /regnumber your register number
+  . /department your department
+  . /color your favourite color
+
+8. Created a Dockerfile and built the Docker Image.
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/954e1b43-6170-435f-ac3b-e09b522895a8)
+
