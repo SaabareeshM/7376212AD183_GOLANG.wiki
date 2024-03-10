@@ -28,4 +28,11 @@
 
 8. Created a Dockerfile and built the Docker Image.
   . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/954e1b43-6170-435f-ac3b-e09b522895a8)
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/0a04bfb6-9d85-421d-ac1c-65e4c3484a71)
+
+9. Then we run the Docker image using the cmd - docker run -p 8080:8080 -t 7376212ad183.
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/2a1006f9-1f0a-4e1d-a527-e1948b2d8fd0)
+
+10. 
+
 
