@@ -4,4 +4,16 @@
   . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/a10e49a2-8a3c-4217-8380-3550f362553c)
   . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/717e05cf-a226-4388-a239-fc834755caa7)
 
+2. Then Download GO extension in VS Code.
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/af9af20c-f12a-4f9f-92c2-147333b53e6a)
 
+3. Started to code my first program to print "Hello World" using GO.
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/72c8d994-2564-4dd3-81cc-4cea51f3ddb9)
+
+4. Then created an artifact for the above code to run the program on any platform.
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/b7070822-e4ac-4837-807b-861e9eb922fa)
+
+5. Then started to create an Package in Go Lang then implemented the package in main function and used it.
+  . ![image](https://github.com/SaabareeshM/7376212AD183_GOLANG/assets/114055625/cdee7676-dcb8-4264-b51b-07657cba0da7)
+
+6. 
